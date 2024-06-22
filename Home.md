@@ -58,7 +58,7 @@ Reinicie o servico
 
 Adicione um usuario
 
-![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://github.com/alissone/ubuntu-server/assets/6274136/c096ccd7-1c52-4991-bc3f-9d542386f937)
+![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://raw.githubusercontent.com/alissone/ubuntu-server/main/VirtualBox_UbuntuServer2024_17_06_2024_21_38_21.png)
 ![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://github.com/alissone/ubuntu-server/assets/6274136/070643c6-6dac-4510-ac4e-0ef827990ba9)
 
 De permissoes ao usuario de escrita e reincie o servico
