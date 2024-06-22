@@ -26,6 +26,8 @@ Depois, instalaremos nosso editor preferido
 
 ## Configurando o Apache
 
+> Apache é um software de servidor web de código aberto popular que permite aos usuários hospedar sites e atender solicitações HTTP. É um dos servidores web mais utilizados no mundo, conhecido por sua estabilidade, escalabilidade e opções de personalização.
+
 ![VirtualBox_UbuntuServer2024_17_06_2024_16_24_06](https://github.com/alissone/ubuntu-server/assets/6274136/ee5f0a6c-2ad0-406e-8b9e-5977f4193f21)
 
 ![VirtualBox_UbuntuServer2024_17_06_2024_16_24_11](https://github.com/alissone/ubuntu-server/assets/6274136/1f8da84b-a6fa-4d30-9ddd-ea1ca5334bce)
@@ -35,6 +37,8 @@ Depois, instalaremos nosso editor preferido
 ![VirtualBox_UbuntuServer2024_17_06_2024_20_26_29](https://github.com/alissone/ubuntu-server/assets/6274136/f56cc1d6-fd13-4dd4-83f3-9f89acde4981)
 
 ## Configurando o servidor FTP
+
+> FTP (File Transfer Protocol) é um protocolo de rede padrão usado para transferir arquivos pela Internet. Em um ambiente Linux, um servidor FTP pode ser configurado para permitir que os usuários carreguem, baixem ou gerenciem arquivos em uma máquina remota, geralmente usando ferramentas de linha de comando como ftp ou sftp.
 
 Edite o arquivo `/etc/proftpd/proftpd.conf`
 
@@ -56,7 +60,24 @@ Adicione um usuario
 ![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://github.com/alissone/ubuntu-server/assets/6274136/c096ccd7-1c52-4991-bc3f-9d542386f937)
 ![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://github.com/alissone/ubuntu-server/assets/6274136/070643c6-6dac-4510-ac4e-0ef827990ba9)
 
-De permissoes ao usuario de escrita
+De permissoes ao usuario de escrita e reincie o servico
+
+![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://github.com/alissone/ubuntu-server/assets/6274136/d1da73f4-11ac-426c-a613-cf2de6fba4e3)
+
+![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://github.com/alissone/ubuntu-server/assets/6274136/6b6a4eac-c76e-4d0e-b26b-8bef6c30634b)
+
+## Configurando o Samba
+
+> Samba é uma implementação de código aberto do protocolo SMB/CIFS, que permite o compartilhamento de arquivos entre sistemas Linux e Windows. Ele permite que os usuários acessem pastas e impressoras compartilhadas em uma máquina Linux a partir de computadores Windows e vice-versa, tornando-o uma ferramenta crucial para comunicação entre plataformas.
+
+![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://github.com/alissone/ubuntu-server/assets/6274136/aa36fc7b-450a-41b1-ba77-eaefb51e3ac0)
+
+## Configurando DHCP 
+> DHCP (Dynamic Host Configuration Protocol) é um protocolo que atribui endereços IP e outras configurações de rede a dispositivos em uma rede. O pacote isc-dhcp-server fornece uma implementação de servidor DHCP para sistemas Linux, que pode ser usado para gerenciar a alocação de endereços IP e tempos de concessão para dispositivos conectados.
 
 
+## Configurando DNS
+> DNS (Domain Name System) é uma infraestrutura crítica da Internet que traduz nomes de domínio legíveis por humanos em endereços IP. O pacote bind9 fornece uma implementação de servidor DNS para sistemas Linux, permitindo aos usuários configurar servidores de nomes personalizados, arquivos de zona e mecanismos de cache para pesquisas e resolução eficientes de nomes de domínio.
 
+## Configurando o Squid
+> Squid é um servidor de cache proxy da web de código aberto que acelera e otimiza o tráfego HTTP, armazenando páginas da web acessadas com frequência em um cache. Isso pode melhorar o desempenho, reduzir a carga da rede e fornecer recursos como filtragem de conteúdo e reescrita de URL.
