@@ -47,13 +47,14 @@ Edite o arquivo `/etc/proftpd/proftpd.conf`
 
 Modifique o arquivo conforme a imagem abaixo
 
-![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://github.com/alissone/ubuntu-server/assets/6274136/9d1f7852-913d-468e-99d3-a878c22b154e)
-![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://github.com/alissone/ubuntu-server/assets/6274136/049a408f-a651-48db-88dd-fe00e102fbe5)
+![VirtualBox_UbuntuServer2024_17_06_2024_21_02_39](https://github.com/alissone/ubuntu-server/assets/6274136/55a54a11-f1c0-4995-ab17-46af8d623fb1)
+![VirtualBox_UbuntuServer2024_17_06_2024_21_14_41](https://github.com/alissone/ubuntu-server/assets/6274136/200e3024-2bbe-4ee7-97d7-49113d540400)
 
 Reinicie o servico
+![VirtualBox_UbuntuServer2024_17_06_2024_21_02_39](https://github.com/alissone/ubuntu-server/assets/6274136/8c3f3d57-0b4c-49d1-a79e-4b3cbbe96240)
+![VirtualBox_UbuntuServer2024_17_06_2024_20_29_07](https://github.com/alissone/ubuntu-server/assets/6274136/c4de3a45-ff8c-474b-9a38-f13bb57ccd75)
+![VirtualBox_UbuntuServer2024_17_06_2024_21_38_21](https://github.com/alissone/ubuntu-server/assets/6274136/d3526818-1fe6-4146-9c73-f974a842c678)
 
-![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://github.com/alissone/ubuntu-server/assets/6274136/53c36126-f4a0-4682-9edf-987d7f581c86)
-![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://github.com/alissone/ubuntu-server/assets/6274136/4edf660c-54df-4351-97f7-18b833d1a95e)
 
 Adicione um usuario
 
