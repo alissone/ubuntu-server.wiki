@@ -74,6 +74,7 @@ De permissoes ao usuario de escrita e reincie o servico
 > DHCP (Dynamic Host Configuration Protocol) é um protocolo que atribui endereços IP e outras configurações de rede a dispositivos em uma rede. O pacote isc-dhcp-server fornece uma implementação de servidor DHCP para sistemas Linux, que pode ser usado para gerenciar a alocação de endereços IP e tempos de concessão para dispositivos conectados.
 
 
+
 ## Configurando DNS
 > DNS (Domain Name System) é uma infraestrutura crítica da Internet que traduz nomes de domínio legíveis por humanos em endereços IP. O pacote bind9 fornece uma implementação de servidor DNS para sistemas Linux, permitindo aos usuários configurar servidores de nomes personalizados, arquivos de zona e mecanismos de cache para pesquisas e resolução eficientes de nomes de domínio.
 
