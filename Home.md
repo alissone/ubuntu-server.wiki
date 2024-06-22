@@ -51,15 +51,12 @@ Modifique o arquivo conforme a imagem abaixo
 ![VirtualBox_UbuntuServer2024_17_06_2024_21_14_41](https://github.com/alissone/ubuntu-server/assets/6274136/200e3024-2bbe-4ee7-97d7-49113d540400)
 
 Reinicie o servico
-![VirtualBox_UbuntuServer2024_17_06_2024_21_02_39](https://github.com/alissone/ubuntu-server/assets/6274136/8c3f3d57-0b4c-49d1-a79e-4b3cbbe96240)
-![VirtualBox_UbuntuServer2024_17_06_2024_20_29_07](https://github.com/alissone/ubuntu-server/assets/6274136/c4de3a45-ff8c-474b-9a38-f13bb57ccd75)
-![VirtualBox_UbuntuServer2024_17_06_2024_21_38_21](https://github.com/alissone/ubuntu-server/assets/6274136/d3526818-1fe6-4146-9c73-f974a842c678)
+![VirtualBox_UbuntuServer2024_17_06_2024_21_02_39](https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_21_16_05.png?raw=true)
 
 
 Adicione um usuario
 
 ![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://raw.githubusercontent.com/alissone/ubuntu-server/main/VirtualBox_UbuntuServer2024_17_06_2024_21_38_21.png)
-![VirtualBox_UbuntuServer2024_17_06_2024_20_27_57](https://github.com/alissone/ubuntu-server/assets/6274136/070643c6-6dac-4510-ac4e-0ef827990ba9)
 
 De permissoes ao usuario de escrita e reincie o servico
 
