@@ -29,18 +29,23 @@ Depois, instalaremos nosso editor preferido
 > [!TIP]
 > Apache é um software de servidor web de código aberto popular que permite aos usuários hospedar sites e atender solicitações HTTP. É um dos servidores web mais utilizados no mundo, conhecido por sua estabilidade, escalabilidade e opções de personalização.
 
+Iremos realizar a instalação com o comando `sudo apt install apache2 apache2-doc`
+
 ![VirtualBox_UbuntuServer2024_17_06_2024_16_24_06](https://github.com/alissone/ubuntu-server/assets/6274136/ee5f0a6c-2ad0-406e-8b9e-5977f4193f21)
 
 ![VirtualBox_UbuntuServer2024_17_06_2024_16_24_11](https://github.com/alissone/ubuntu-server/assets/6274136/1f8da84b-a6fa-4d30-9ddd-ea1ca5334bce)
 
-![VirtualBox_UbuntuServer2024_17_06_2024_18_05_55](https://github.com/alissone/ubuntu-server/assets/6274136/7b166351-8a6d-4bc7-bd7a-e950e68ab260)
-
-![VirtualBox_UbuntuServer2024_17_06_2024_20_26_29](https://github.com/alissone/ubuntu-server/assets/6274136/f56cc1d6-fd13-4dd4-83f3-9f89acde4981)
 
 ## Configurando o servidor FTP
 
 > [!TIP]
 > FTP (File Transfer Protocol) é um protocolo de rede padrão usado para transferir arquivos pela Internet. Em um ambiente Linux, um servidor FTP pode ser configurado para permitir que os usuários carreguem, baixem ou gerenciem arquivos em uma máquina remota, geralmente usando ferramentas de linha de comando como ftp ou sftp.
+
+Vamos instalar o proftpd com o comando `sudo apt install proftpd`
+
+![VirtualBox_UbuntuServer2024_17_06_2024_18_05_55](https://github.com/alissone/ubuntu-server/assets/6274136/7b166351-8a6d-4bc7-bd7a-e950e68ab260)
+
+![VirtualBox_UbuntuServer2024_17_06_2024_20_26_29](https://github.com/alissone/ubuntu-server/assets/6274136/f56cc1d6-fd13-4dd4-83f3-9f89acde4981)
 
 Edite o arquivo `/etc/proftpd/proftpd.conf`
 
