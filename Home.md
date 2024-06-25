@@ -95,3 +95,24 @@ De permissoes ao usuario de escrita e reincie o servico
 
 > [!TIP]
 > Squid é um servidor de cache proxy da web de código aberto que acelera e otimiza o tráfego HTTP, armazenando páginas da web acessadas com frequência em um cache. Isso pode melhorar o desempenho, reduzir a carga da rede e fornecer recursos como filtragem de conteúdo e reescrita de URL.
+
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_22_40_51.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_22_40_51.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_22_42_55.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_22_46_19.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_22_53_27.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_22_56_42.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_04_12.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_04_36.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_09_51.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_12_13.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_14_38.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_15_25.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_17_16.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_17_44.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_18_24.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_19_37.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_21_45.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_26_48.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_29_25.png?raw=true">
+<img width="1600" src="https://github.com/alissone/ubuntu-server/blob/main/VirtualBox_UbuntuServer2024_17_06_2024_23_30_55.png?raw=true">
